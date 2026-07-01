@@ -187,3 +187,5 @@ Aspiring Software Engineer | Python | SQL | Data Analytics
 ## 📄 License
 
 This project is open-source and available for educational and learning purposes.
+
+<img width="601" height="749" alt="image" src="https://github.com/user-attachments/assets/5d370062-c9a8-4204-a8ce-132c5b566ce7" />
