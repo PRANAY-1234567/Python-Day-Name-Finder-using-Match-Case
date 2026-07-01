@@ -3,7 +3,6 @@
 ## 📌 Overview
 
 This project demonstrates the use of Python's **`match-case`** statement (introduced in Python 3.10) to determine the name of a day based on a user-entered number.
-
 The program accepts a number between **1 and 7** and displays the corresponding day of the week. If the entered number is outside the valid range, an appropriate error message is shown.
 
 This project is ideal for beginners learning Python's structural pattern matching.
